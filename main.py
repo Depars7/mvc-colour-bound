@@ -166,3 +166,11 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def _self_check():
+    # Triangle needs 2, a square cycle needs 2, a star needs 1.
+    tri = [0b110, 0b101, 0b011]
+    assert cover_size(tri, 3) == 2
+    square = [0b1010, 0b0101, 0b1010, 0b0101]
+    assert cover_size(square, 4) == 2
