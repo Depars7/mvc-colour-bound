@@ -7,7 +7,7 @@ a maximum clique in the complement graph, with Tomita-style greedy
 colouring branch and bound over integer bitmasks. A multi-seed greedy
 independent set gives the first lower bound. Answer per graph is
 vertices minus the largest independent set, plus forced leaf picks.
-Deterministic, standard library only, no network, no randomness.
+Deterministic, standard library only, no network and no randomness.
 """
 
 import os
